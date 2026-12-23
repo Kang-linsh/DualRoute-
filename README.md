@@ -1,6 +1,17 @@
 # DualRoute · 双网分流助手
 
-Windows 10/11 x64 桌面工具。让指定网站通过办公网络访问，其他普通 IPv4 流量优先使用手机网络。使用 C#、WinForms 和 Windows IP Helper API 实现，无第三方运行库。
+[![下载 DualRoute.exe](https://img.shields.io/badge/Download-DualRoute.exe-087F68?style=for-the-badge)](https://github.com/Kang-linsh/DualRoute-/releases/download/v1.2.0/DualRoute.exe)
+[![版本 v1.2.0](https://img.shields.io/badge/release-v1.2.0-355284)](https://github.com/Kang-linsh/DualRoute-/releases/tag/v1.2.0)
+![Windows 10/11 x64](https://img.shields.io/badge/Windows-10%2F11%20x64-0078D4)
+[![MIT](https://img.shields.io/badge/license-MIT-555555)](LICENSE)
+
+**[直接下载 Windows 版（25.5 KB）](https://github.com/Kang-linsh/DualRoute-/releases/download/v1.2.0/DualRoute.exe)** · [SHA-256 校验文件](https://github.com/Kang-linsh/DualRoute-/releases/download/v1.2.0/SHA256SUMS.txt) · [所有版本](https://github.com/Kang-linsh/DualRoute-/releases)
+
+电脑同时连着办公网和手机时，DualRoute 让指定网站走办公网，其他普通 IPv4 流量优先走手机。切换网页时无需反复切换 Wi-Fi。
+
+## 选择连接方式
+
+先接通两路网络，再按下表选择模式。手机通过 USB 连接时，Windows 可能将它显示为“以太网 2”或 `Remote NDIS`。如果列表里没有手机，请确认数据线支持传输、手机已开启 USB 网络共享，然后点击“刷新网卡”。
 
 | 模式 | 办公网 | 手机网络 |
 | --- | --- | --- |
