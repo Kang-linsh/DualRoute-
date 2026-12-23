@@ -1,4 +1,4 @@
-# DualRoute · 双网分流助手
+# DualRoute · 双网分流助手 · 内外网免切换助手 · 内外网分流助手无需切换网络
 
 [![下载 DualRoute.exe](https://img.shields.io/badge/Download-DualRoute.exe-087F68?style=for-the-badge)](https://github.com/Kang-linsh/DualRoute-/releases/download/v1.2.0/DualRoute.exe)
 [![版本 v1.2.0](https://img.shields.io/badge/release-v1.2.0-355284)](https://github.com/Kang-linsh/DualRoute-/releases/tag/v1.2.0)
